@@ -16,7 +16,7 @@ The program:
 6. Writes all output to `logs.txt`
 
 ## Where it sits in Linux Input Stack
-<img width="600" src="images/architecture.png" alt="architecture">
+<img width="800" src="images/architecture.png" alt="architecture">
 
 ## Features
 - **Direct kernel-level capture**: Reads raw input events, not OS-level keyboard APIs

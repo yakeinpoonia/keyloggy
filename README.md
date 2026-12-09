@@ -15,6 +15,9 @@ The program:
 5. Logs combinations (e.g., `Ctrl+Shift+A`) while preserving the press order
 6. Writes all output to `logs.txt`
 
+## Where it sits in Linux Input Stack
+<img width="600" src="images/architecture.png" alt="architecture">
+
 ## Features
 - **Direct kernel-level capture**: Reads raw input events, not OS-level keyboard APIs
 - **Human-readable output**: Converts keycodes to actual key names and characters

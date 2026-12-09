@@ -131,7 +131,7 @@ void captureEvents(char* kbd_device){
     }
 
     // Creating file to store captured keys
-    int output_fd = open("logs.txt", O_WRONLY | O_CREAT | O_TRUNC, 0644);
+    int output_fd = open("logs/logs.txt", O_WRONLY | O_CREAT | O_TRUNC, 0644);
     // Chekcing if file created and opened successfully
     if(output_fd == -1){
         std::cout << "Error creating log file" << '\n';
